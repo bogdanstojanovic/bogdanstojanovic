@@ -1,30 +1,22 @@
-### Hi there 👋. My name is Bogdan. I am a Software developer with specialization in diagnosis and resolving CMS and web applications.  
+### Bogdan Stojanovic | Senior Software Engineer 👋
 
-⚡Your web apps headaches. A thing of the past. 
-🤔How can I say that with confidence?
+Like converting problems into clear, scalable solutions.
 
-My approach to tech and business proffesionals is simple. No flashy tricks or superhero skills. I do not believe in superheroes. 
-I listen, I think in terms of your benefit, and apply my knowledge through experience in technology. 
+**What I Excel At:**
+- Migrating systems/apps to **cloud-native architectures**.
+- Creating efficient CI/CD pipelines (Azure DevOps, GitHub Actions, Docker).
+- Ensuring compliance and robust integration (OAuth, GDPR, Salesforce APIs, Optimizely CMS).
 
-💬 Azure, Asp.net core, C#, Next.js, Astro, Typescript, Optimizely, Umbraco, Sanity... 
+**Recent Achievements:**
+- Delivered significant performance optimizations (up to **35%** improvement) for global companies like Yara International.
+- Reduced release cycles dramatically by introducing modern development practices.
 
-#### All implemented in ways that make things easier for you, not harder.
+**Tech Toolbox:**
+- **Languages:** C#, Typescript, Python
+- **Frameworks:** .NET Core, Next.js, Astro, Angular
+- **Cloud & DevOps:** Azure, GitHub Actions, Docker Compose, Kubernetes
+- **CMS Specializations:** Optimizely, Umbraco, Sanity
 
-[:email: My email](mailto:bogdan.stojanovic@gmail.com)  
+If you’re tackling complex projects and value clarity, ownership, and real-world experience 👉🏻 I’m your collaborator.
 
-[![Linkedin](https://i.stack.imgur.com/gVE0j.png) LinkedIn](https://www.linkedin.com/in/bogdanstojanovic/)
-
-<!--
-**bogdanstojanovic/bogdanstojanovic** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+📮 [bogdan.stojanovic@gmail.com](mailto:bogdan.stojanovic@gmail.com) | 🔗 [LinkedIn Profile](https://www.linkedin.com/in/bogdanstojanovic/)
