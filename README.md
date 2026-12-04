@@ -1,114 +1,154 @@
 # Hi, I'm Bogdan 👋
 
-Software engineer and technical lead with 18+ years of experience building, fixing, and operating software systems. Not only software. I am renovating my house as well. Fix the problems and pipelines. 
+**Software Engineer. Architect. Product Builder. Occasionally a Construction Worker.**
 
-I work mostly with **.NET, distributed systems, APIs, PostgreSQL/SQL Server, Kubernetes and cloud infrastructure**. Concrete, dry walls as well.
+I've been building software professionally since 2007. These days, I spend my time somewhere between software architecture, distributed systems, infrastructure, product development and renovating my house.
 
-These days I'm particularly interested in the intersection of:
+Different materials. Surprisingly similar engineering problems.
 
-* software architecture
-* legacy system modernization
-* reliable production systems
-* developer tooling
-* AI-assisted software development
-* small, useful software products
-* How to make electrical wiring elegant and working while optimizing material and organise with other renovation tasks. 
+Whether I'm modernizing a legacy .NET application, designing a Kubernetes platform or planning electrical installations, I tend to ask the same questions:
 
-## What I care about
+- What problem are we actually solving?
+- Where does the complexity belong?
+- How much will this cost to maintain?
+- What happens when something fails?
+- Can we make it simpler?
 
-I like software that is boring in production. 
+I enjoy building things. I enjoy making them work even more.
 
-Not because the problems are boring, but because good engineering should eventually make them boring.
+## What I do
 
-A lot of my work has involved systems where the difficult part wasn't writing another endpoint or adding another framework.
+My professional background spans software development, technical leadership and solution architecture across enterprise platforms, telecommunications, healthcare and digital services.
 
-It was understanding:
+Today, my interests revolve around:
 
-* where responsibility actually belongs
-* why something keeps failing in production
-* how systems should communicate
-* what should be simplified instead of rebuilt
-* how to introduce change without breaking existing users
-* how to turn architectural discussions into decisions
+- Software architecture and distributed systems
+- Legacy modernization without unnecessary rewrites
+- Infrastructure, automation and developer experience
+- AI-assisted software engineering
+- Data-driven products and business intelligence
+- Building sustainable, independent software businesses
 
-I have worked on everything from large public platforms and enterprise systems to small products and self-hosted infrastructure.
+I'm equally comfortable discussing architectural trade-offs, investigating a production failure, configuring infrastructure or questioning whether a feature should exist in the first place.
 
-## Current stack
+## Building beyond the code
 
-```text
-Backend        C# / .NET / ASP.NET
-Data           PostgreSQL / SQL Server
-Infrastructure Kubernetes / k3s / Docker / Argo CD
-Web            Next.js / TypeScript
-Cloud          Azure / Cloudflare / Hetzner
-Architecture   APIs / Integrations / Event-driven systems
-AI             Codex / Claude Code / AI-assisted development
-```
+I'm increasingly interested in the entire lifecycle of a software product.
 
-## What I'm experimenting with
+Finding a real problem, understanding a market, collecting and transforming data, building a solution, operating it and convincing someone that it is worth paying for.
 
-I'm currently exploring how software development changes when AI can handle more of the implementation.
+That last part is often considerably harder than writing the software.
 
-My working assumption:
+### Current projects
 
-> Code is becoming cheaper. Good engineering judgment isn't.
+**[RivalForte](https://rivalforte.com)**
 
-That means I'm increasingly interested in workflows where humans define the problem, constraints and architecture while coding agents handle more of the implementation.
+Market intelligence for independent hotels. Turning fragmented hospitality pricing data into understandable market signals that help hotel operators make better pricing decisions.
 
-GitHub Issues, specifications, architecture decisions and repository context become part of the development interface.
+**Hospitality Intelligence**
 
-## My engineering principles
+Experimenting with review analytics, local business intelligence and transforming unstructured public data into actionable business insights.
 
-**Understand the problem before designing the system.**
+**Self-hosted infrastructure**
 
-**Prefer simple architecture until complexity earns its place.**
+Building and operating my own Kubernetes-based platform with GitOps, automated deployments, monitoring, identity management and database infrastructure.
 
-**Production is part of development.**
+Not because everything needs Kubernetes, but because understanding how software operates is an important part of understanding how to build it.
 
-**Architecture should help teams make decisions, not produce diagrams.**
+## Engineering in the age of AI
 
-**Automate repetitive work.**
+I've been writing software long enough to remember when finding a good implementation example was a significant part of the job.
 
-**Own the outcome, not just the code.**
+Today, an AI coding agent can generate that implementation in seconds.
 
-## A bit of history
+But generating code and engineering a system are not the same thing.
 
-I've been building software professionally since 2007.
+> Code is becoming cheaper. Engineering judgment isn't.
 
-Along the way I've worked on:
+I'm exploring development workflows where humans define problems, constraints, architecture and acceptance criteria, while AI agents take on an increasing share of implementation.
 
-* large enterprise web platforms
-* healthcare systems
-* high-traffic public services
-* CMS platforms across dozens of countries
-* integrations and distributed systems
-* CI/CD and development platforms
-* legacy .NET systems
-* Kubernetes infrastructure
+Repositories, specifications, GitHub Issues, architectural decisions and automated verification are becoming part of the programming interface.
 
-I've worked as a developer, team lead and solution architect.
+The challenge is no longer simply how to produce more code.
 
-That experience has made me much more interested in **why systems succeed or fail** than in which framework happens to be popular this year.
+It's how to produce less unnecessary code while delivering more value.
 
-## This GitHub
+## Technologies I work with
 
-You'll find a mixture of:
+| Area | Technologies |
+|---|---|
+| Backend | C#, .NET, ASP.NET Core |
+| Frontend | Next.js, React, TypeScript |
+| Data | PostgreSQL, SQL Server, MySQL |
+| CMS | Optimizely, Umbraco, Sanity |
+| Infrastructure | Kubernetes, k3s, Docker, Argo CD |
+| Cloud | Azure, Hetzner, Cloudflare |
+| Observability | Grafana, Prometheus |
+| Automation | GitHub Actions, GitLab CI/CD, n8n |
+| AI Engineering | Claude Code, Codex, agent-assisted workflows |
 
-* production experiments
-* infrastructure
-* .NET projects
-* AI coding workflows
-* architecture experiments
-* internal tools
-* small SaaS/product ideas
-* things I built because I wanted to understand them
+Technologies are tools, not identities. The right choice depends on the problem, the constraints and the people who will maintain the solution.
 
-Some repositories are products.
+## Things I believe about engineering
 
-Some are experiments.
+- **Complexity is a liability until it proves its value.**
+- Architecture should produce decisions, not endless discussions.
+- Production is part of development, not somebody else's responsibility.
+- The strongest engineer in a team doesn't necessarily write the most code.
+- Modernization doesn't automatically mean replacement.
+- Automation should remove work, not create another system to babysit.
+- Technical excellence without business value is an expensive hobby.
+- Good engineering makes difficult problems look surprisingly simple.
 
-Some exist because building something is still the fastest way I know to learn.
+## A little history
+
+Since 2007, I've worked as a software developer, team lead and solution architect.
+
+My professional journey has taken me through:
+
+- International enterprise platforms
+- Telecommunications systems
+- Norwegian public healthcare services
+- Multinational CMS implementations
+- Healthcare and connected-device platforms
+- Distributed systems and integrations
+- Cloud infrastructure and delivery platforms
+
+I've seen technologies become fashionable, become industry standards and eventually become legacy systems.
+
+The names change. Many of the underlying engineering problems don't.
+
+## Outside software
+
+I'm renovating a house.
+
+Electrical installations, concrete, drywall, flooring, construction planning and occasionally discovering what previous generations of builders considered a reasonable architectural decision.
+
+Legacy modernization, just with more dust.
+
+It turns out that construction and software engineering share quite a lot:
+
+- Hidden dependencies
+- Undocumented decisions
+- Technical debt
+- Budget constraints
+- Problems discovered during implementation
+- The temptation to rebuild everything from scratch
+
+And in both disciplines, the quality of the foundations eventually becomes visible.
+
+## What you'll find here
+
+This GitHub is a mixture of commercial projects, infrastructure, experiments, automation, developer tools and ideas that may or may not become businesses.
+
+Some repositories solve real customer problems.
+
+Some solve my own problems.
+
+Some exist because building something is still the best way to understand it.
 
 ---
 
-**Build useful things. Keep the architecture understandable. Make production boring.**
+**Build useful things. Question unnecessary complexity. Own the outcome. Make production boring.**
+
+📍 Based in Austria
